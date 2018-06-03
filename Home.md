@@ -7,5 +7,9 @@ Welcome to the Learn-VBA wiki!
 ### VBA是什么？
  VBA(Visual Basic For Application)是一门编程语言，是office中的一种应用程序开发工具。
 ### VBA可以干什么？
-VBA是一种图灵完备语言。图灵完备：
+VBA是一种图灵完备语言。图灵完备：可以执行一切能够被描述成算法的问题。
 
+### 我学会了用VBA干什么个？
+- 操作EXCEL表格
+- 读取本地文件，及TXT文档内容。
+- 操作XML文档，对其进行读写。
